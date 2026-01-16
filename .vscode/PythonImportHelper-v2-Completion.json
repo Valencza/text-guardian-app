@@ -1,0 +1,561 @@
+[
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "joblib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "joblib",
+        "description": "joblib",
+        "detail": "joblib",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "psycopg2",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "psycopg2",
+        "description": "psycopg2",
+        "detail": "psycopg2",
+        "documentation": {}
+    },
+    {
+        "label": "RealDictCursor",
+        "importPath": "psycopg2.extras",
+        "description": "psycopg2.extras",
+        "isExtraImport": true,
+        "detail": "psycopg2.extras",
+        "documentation": {}
+    },
+    {
+        "label": "RealDictCursor",
+        "importPath": "psycopg2.extras",
+        "description": "psycopg2.extras",
+        "isExtraImport": true,
+        "detail": "psycopg2.extras",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "TfidfVectorizer",
+        "importPath": "sklearn.feature_extraction.text",
+        "description": "sklearn.feature_extraction.text",
+        "isExtraImport": true,
+        "detail": "sklearn.feature_extraction.text",
+        "documentation": {}
+    },
+    {
+        "label": "LogisticRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "LogisticRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "classification_report",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "classification_report",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "ClassifyRequest",
+        "kind": 6,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "class ClassifyRequest(BaseModel):\n    text: str\nclass ClassifyResponse(BaseModel):\n    predicted_label: str\n    prob_clean: float\n    prob_spam: float\n    prob_toxic: float\n@app.get(\"/health\")\ndef health():\n    return {\"status\": \"ok\"}",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "ClassifyResponse",
+        "kind": 6,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "class ClassifyResponse(BaseModel):\n    predicted_label: str\n    prob_clean: float\n    prob_spam: float\n    prob_toxic: float\n@app.get(\"/health\")\ndef health():\n    return {\"status\": \"ok\"}\n@app.post(\"/classify-message\", response_model=ClassifyResponse)\ndef classify_message(payload: ClassifyRequest):",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "MessageItem",
+        "kind": 6,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "class MessageItem(BaseModel):\n    id: int\n    text: str\n    predicted_label: str\n    prob_clean: float\n    prob_spam: float\n    prob_toxic: float\n    created_at: datetime\nclass UpdateLabelRequest(BaseModel):\n    label_manual: str",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "UpdateLabelRequest",
+        "kind": 6,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "class UpdateLabelRequest(BaseModel):\n    label_manual: str\n@app.get(\"/messages\", response_model=List[MessageItem])\ndef get_messages(limit: int = 50):\n    conn = get_conn()\n    cur = conn.cursor()\n    cur.execute(\n        \"\"\"\n        SELECT\n          id,",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_conn",
+        "kind": 2,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "def get_conn():\n    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)\nclass ClassifyRequest(BaseModel):\n    text: str\nclass ClassifyResponse(BaseModel):\n    predicted_label: str\n    prob_clean: float\n    prob_spam: float\n    prob_toxic: float\n@app.get(\"/health\")",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "health",
+        "kind": 2,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "def health():\n    return {\"status\": \"ok\"}\n@app.post(\"/classify-message\", response_model=ClassifyResponse)\ndef classify_message(payload: ClassifyRequest):\n    if text_pipeline is None:\n        # fallback jika model belum dilatih\n        predicted_label = \"clean\"\n        prob_clean = 0.34\n        prob_spam = 0.33\n        prob_toxic = 0.33",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "classify_message",
+        "kind": 2,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "def classify_message(payload: ClassifyRequest):\n    if text_pipeline is None:\n        # fallback jika model belum dilatih\n        predicted_label = \"clean\"\n        prob_clean = 0.34\n        prob_spam = 0.33\n        prob_toxic = 0.33\n    else:\n        probs = text_pipeline.predict_proba([payload.text])[0]\n        classes = list(text_pipeline.classes_)",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_messages",
+        "kind": 2,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "def get_messages(limit: int = 50):\n    conn = get_conn()\n    cur = conn.cursor()\n    cur.execute(\n        \"\"\"\n        SELECT\n          id,\n          text,\n          predicted_label,\n          prob_clean::float,",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "update_message_label",
+        "kind": 2,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "def update_message_label(message_id: int, payload: UpdateLabelRequest):\n    conn = get_conn()\n    cur = conn.cursor()\n    cur.execute(\n        \"\"\"\n        UPDATE messages\n        SET label_manual = %s\n        WHERE id = %s\n        \"\"\",\n        (payload.label_manual, message_id),",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "app = FastAPI()\norigins = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=origins,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "origins",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "origins = [\n    \"http://localhost:3000\",\n    \"http://127.0.0.1:3000\",\n]\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=origins,\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"],\n)",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "BASE_DIR = os.path.dirname(__file__)\nMODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\ntext_pipeline = joblib.load(MODEL_PATH) if os.path.exists(MODEL_PATH) else None\nDATABASE_URL = os.getenv(\n    \"DATABASE_URL\",\n    \"postgres://tg_user:tg_pass@db:5432/tg_db\",\n)\ndef get_conn():\n    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)\nclass ClassifyRequest(BaseModel):",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL_PATH",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "MODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\ntext_pipeline = joblib.load(MODEL_PATH) if os.path.exists(MODEL_PATH) else None\nDATABASE_URL = os.getenv(\n    \"DATABASE_URL\",\n    \"postgres://tg_user:tg_pass@db:5432/tg_db\",\n)\ndef get_conn():\n    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)\nclass ClassifyRequest(BaseModel):\n    text: str",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "text_pipeline",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "text_pipeline = joblib.load(MODEL_PATH) if os.path.exists(MODEL_PATH) else None\nDATABASE_URL = os.getenv(\n    \"DATABASE_URL\",\n    \"postgres://tg_user:tg_pass@db:5432/tg_db\",\n)\ndef get_conn():\n    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)\nclass ClassifyRequest(BaseModel):\n    text: str\nclass ClassifyResponse(BaseModel):",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "backend.app.main",
+        "description": "backend.app.main",
+        "peekOfCode": "DATABASE_URL = os.getenv(\n    \"DATABASE_URL\",\n    \"postgres://tg_user:tg_pass@db:5432/tg_db\",\n)\ndef get_conn():\n    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)\nclass ClassifyRequest(BaseModel):\n    text: str\nclass ClassifyResponse(BaseModel):\n    predicted_label: str",
+        "detail": "backend.app.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_conn",
+        "kind": 2,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "def get_conn():\n    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)\nBASE_DIR = os.path.dirname(__file__)\nSEED_PATH = os.path.join(BASE_DIR, \"seed_messages.csv\")\nMODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\n# 1. load seed data\nseed_df = pd.read_csv(SEED_PATH)\n# 2. load manual labeled data from DB\nconn = get_conn()\ncur = conn.cursor()",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE_URL",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "DATABASE_URL = os.getenv(\n    \"DATABASE_URL\",\n    \"postgres://tg_user:tg_pass@db:5432/tg_db\",\n)\ndef get_conn():\n    return psycopg2.connect(DATABASE_URL, cursor_factory=RealDictCursor)\nBASE_DIR = os.path.dirname(__file__)\nSEED_PATH = os.path.join(BASE_DIR, \"seed_messages.csv\")\nMODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\n# 1. load seed data",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "BASE_DIR = os.path.dirname(__file__)\nSEED_PATH = os.path.join(BASE_DIR, \"seed_messages.csv\")\nMODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\n# 1. load seed data\nseed_df = pd.read_csv(SEED_PATH)\n# 2. load manual labeled data from DB\nconn = get_conn()\ncur = conn.cursor()\ncur.execute(\n    \"\"\"",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "SEED_PATH",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "SEED_PATH = os.path.join(BASE_DIR, \"seed_messages.csv\")\nMODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\n# 1. load seed data\nseed_df = pd.read_csv(SEED_PATH)\n# 2. load manual labeled data from DB\nconn = get_conn()\ncur = conn.cursor()\ncur.execute(\n    \"\"\"\n    SELECT text, label_manual",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL_PATH",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "MODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\n# 1. load seed data\nseed_df = pd.read_csv(SEED_PATH)\n# 2. load manual labeled data from DB\nconn = get_conn()\ncur = conn.cursor()\ncur.execute(\n    \"\"\"\n    SELECT text, label_manual\n    FROM messages",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "seed_df",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "seed_df = pd.read_csv(SEED_PATH)\n# 2. load manual labeled data from DB\nconn = get_conn()\ncur = conn.cursor()\ncur.execute(\n    \"\"\"\n    SELECT text, label_manual\n    FROM messages\n    WHERE label_manual IS NOT NULL\n    \"\"\"",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "conn",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "conn = get_conn()\ncur = conn.cursor()\ncur.execute(\n    \"\"\"\n    SELECT text, label_manual\n    FROM messages\n    WHERE label_manual IS NOT NULL\n    \"\"\"\n)\nrows = cur.fetchall()",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "cur",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "cur = conn.cursor()\ncur.execute(\n    \"\"\"\n    SELECT text, label_manual\n    FROM messages\n    WHERE label_manual IS NOT NULL\n    \"\"\"\n)\nrows = cur.fetchall()\ncur.close()",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "rows",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "rows = cur.fetchall()\ncur.close()\nconn.close()\nmanual_df = pd.DataFrame(rows) if rows else pd.DataFrame(columns=[\"text\", \"label_manual\"])\nif not manual_df.empty:\n    manual_df = manual_df.rename(columns={\"label_manual\": \"label\"})\n    all_df = pd.concat([seed_df, manual_df], ignore_index=True)\nelse:\n    all_df = seed_df\nprint(\"Total samples for training:\", len(all_df))",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "manual_df",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "manual_df = pd.DataFrame(rows) if rows else pd.DataFrame(columns=[\"text\", \"label_manual\"])\nif not manual_df.empty:\n    manual_df = manual_df.rename(columns={\"label_manual\": \"label\"})\n    all_df = pd.concat([seed_df, manual_df], ignore_index=True)\nelse:\n    all_df = seed_df\nprint(\"Total samples for training:\", len(all_df))\nX = all_df[\"text\"].tolist()\ny = all_df[\"label\"].tolist()\nX_train, X_test, y_train, y_test = train_test_split(",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "X",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "X = all_df[\"text\"].tolist()\ny = all_df[\"label\"].tolist()\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42, stratify=y\n)\npipeline = Pipeline(\n    [\n        (\"tfidf\", TfidfVectorizer(ngram_range=(1, 2), min_df=1)),\n        (\"clf\", LogisticRegression(max_iter=1000)),\n    ]",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "y",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "y = all_df[\"label\"].tolist()\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42, stratify=y\n)\npipeline = Pipeline(\n    [\n        (\"tfidf\", TfidfVectorizer(ngram_range=(1, 2), min_df=1)),\n        (\"clf\", LogisticRegression(max_iter=1000)),\n    ]\n)",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "pipeline",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "pipeline = Pipeline(\n    [\n        (\"tfidf\", TfidfVectorizer(ngram_range=(1, 2), min_df=1)),\n        (\"clf\", LogisticRegression(max_iter=1000)),\n    ]\n)\npipeline.fit(X_train, y_train)\ny_pred = pipeline.predict(X_test)\nprint(classification_report(y_test, y_pred))\njoblib.dump(pipeline, MODEL_PATH)",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "y_pred",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "y_pred = pipeline.predict(X_test)\nprint(classification_report(y_test, y_pred))\njoblib.dump(pipeline, MODEL_PATH)\nprint(\"Saved retrained model to\", MODEL_PATH)\nseed_df = pd.read_csv(SEED_PATH).dropna(subset=[\"text\", \"label\"])\nall_df = all_df.sample(frac=1, random_state=42).reset_index(drop=True)",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "seed_df",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "seed_df = pd.read_csv(SEED_PATH).dropna(subset=[\"text\", \"label\"])\nall_df = all_df.sample(frac=1, random_state=42).reset_index(drop=True)",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "all_df",
+        "kind": 5,
+        "importPath": "backend.app.retrain_from_db",
+        "description": "backend.app.retrain_from_db",
+        "peekOfCode": "all_df = all_df.sample(frac=1, random_state=42).reset_index(drop=True)",
+        "detail": "backend.app.retrain_from_db",
+        "documentation": {}
+    },
+    {
+        "label": "texts",
+        "kind": 5,
+        "importPath": "backend.app.train_text_model",
+        "description": "backend.app.train_text_model",
+        "peekOfCode": "texts = [\n    \"Terima kasih informasinya, sangat membantu\",\n    \"Besok kita meeting jam 10 ya\",\n    \"Saya setuju dengan pendapat Anda\",\n    \"Website ini sangat bermanfaat\",\n    \"Silakan cek dokumen yang saya kirim barusan\",\n    \"Dapatkan uang jutaan rupiah tanpa kerja keras klik link ini sekarang\",\n    \"Promo besar besaran!!! KLIK di sini untuk menang hadiah\",\n    \"Anda terpilih memenangkan hadiah 1 Miliar, kirim data diri sekarang\",\n    \"Kerja dari rumah gaji puluhan juta per minggu, daftar via link ini\",",
+        "detail": "backend.app.train_text_model",
+        "documentation": {}
+    },
+    {
+        "label": "labels",
+        "kind": 5,
+        "importPath": "backend.app.train_text_model",
+        "description": "backend.app.train_text_model",
+        "peekOfCode": "labels = [\n    \"clean\",\n    \"clean\",\n    \"clean\",\n    \"clean\",\n    \"clean\",\n    \"spam\",\n    \"spam\",\n    \"spam\",\n    \"spam\",",
+        "detail": "backend.app.train_text_model",
+        "documentation": {}
+    },
+    {
+        "label": "pipeline",
+        "kind": 5,
+        "importPath": "backend.app.train_text_model",
+        "description": "backend.app.train_text_model",
+        "peekOfCode": "pipeline = Pipeline(\n    [\n        (\"tfidf\", TfidfVectorizer(ngram_range=(1, 2), min_df=1)),\n        (\"clf\", LogisticRegression(max_iter=1000)),\n    ]\n)\npipeline.fit(X_train, y_train)\ny_pred = pipeline.predict(X_test)\nprint(classification_report(y_test, y_pred))\nBASE_DIR = os.path.dirname(__file__)",
+        "detail": "backend.app.train_text_model",
+        "documentation": {}
+    },
+    {
+        "label": "y_pred",
+        "kind": 5,
+        "importPath": "backend.app.train_text_model",
+        "description": "backend.app.train_text_model",
+        "peekOfCode": "y_pred = pipeline.predict(X_test)\nprint(classification_report(y_test, y_pred))\nBASE_DIR = os.path.dirname(__file__)\nMODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\njoblib.dump(pipeline, MODEL_PATH)\nprint(\"Saved text model to\", MODEL_PATH)",
+        "detail": "backend.app.train_text_model",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "backend.app.train_text_model",
+        "description": "backend.app.train_text_model",
+        "peekOfCode": "BASE_DIR = os.path.dirname(__file__)\nMODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\njoblib.dump(pipeline, MODEL_PATH)\nprint(\"Saved text model to\", MODEL_PATH)",
+        "detail": "backend.app.train_text_model",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL_PATH",
+        "kind": 5,
+        "importPath": "backend.app.train_text_model",
+        "description": "backend.app.train_text_model",
+        "peekOfCode": "MODEL_PATH = os.path.join(BASE_DIR, \"text_model.pkl\")\njoblib.dump(pipeline, MODEL_PATH)\nprint(\"Saved text model to\", MODEL_PATH)",
+        "detail": "backend.app.train_text_model",
+        "documentation": {}
+    },
+    {
+        "label": "_Known",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _Known:\n    def __init__(self):\n        self.key = []\n        self.value = []\nclass _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "_String",
+        "kind": 6,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "class _String:\n    def __init__(self, value):\n        self.value = value\ndef _array_keys(value):\n    keys = []\n    i = 0\n    for _ in value:\n        keys.append(i)\n        i += 1\n    return keys",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "parse",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def parse(value, *args, **kwargs):\n    json = _json.loads(value, *args, **kwargs)\n    wrapped = []\n    for value in json:\n        wrapped.append(_wrap(value))\n    input = []\n    for value in wrapped:\n        if isinstance(value, _String):\n            input.append(value.value)\n        else:",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    },
+    {
+        "label": "stringify",
+        "kind": 2,
+        "importPath": "frontend.node_modules.flatted.python.flatted",
+        "description": "frontend.node_modules.flatted.python.flatted",
+        "peekOfCode": "def stringify(value, *args, **kwargs):\n    known = _Known()\n    input = []\n    output = []\n    i = int(_index(known, input, value))\n    while i < len(input):\n        output.append(_transform(known, input, input[i]))\n        i += 1\n    return _json.dumps(output, *args, **kwargs)",
+        "detail": "frontend.node_modules.flatted.python.flatted",
+        "documentation": {}
+    }
+]
